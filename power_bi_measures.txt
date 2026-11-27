@@ -1,0 +1,15 @@
+Power BI DAX Measures (Modeling → New measure)
+
+Total Sales = SUM(sales_data[Sales])
+
+Total Profit = SUM(sales_data[Profit])
+
+Total Units = SUM(sales_data[Units_Sold])
+
+Order Count = DISTINCTCOUNT(sales_data[Order_ID])
+
+Profit Margin = DIVIDE([Total Profit], [Total Sales], 0)
+
+Average Order Value = DIVIDE([Total Sales], [Order Count], 0)
+
+Note: If Power BI renamed the imported table, replace `sales_data` with the actual table name shown in the Fields pane.

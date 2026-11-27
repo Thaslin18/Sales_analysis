@@ -1,0 +1,24 @@
+PROJECT: Sales Performance Analysis Dashboard
+
+Purpose:
+Explore sales data to identify revenue trends, top-performing products, regional performance, and monthly sales movement.
+
+Dataset:
+Synthetic retail dataset containing 1,200 orders from 2024–2025.
+
+Tools:
+Power BI Desktop, Excel, SQL.
+
+What to build:
+Interactive dashboard with KPI cards, monthly sales trend, product/category comparison, regional performance and slicers.
+
+Portfolio deliverables:
+- sales_data.csv (dataset)
+- analysis_queries.sql (SQL queries)
+- power_bi_measures.txt (DAX measures)
+- dashboard_build_guide.md (steps)
+- Sales_Performance_Dashboard.pbix (create in Power BI Desktop)
+- dashboard screenshot (capture after you build report)
+
+Important:
+This repository includes prepared dataset and supporting files. Complete the Power BI report and capture your own screenshot before describing it as a finished dashboard in a resume/interview.
